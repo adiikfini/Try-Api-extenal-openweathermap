@@ -1,0 +1,189 @@
+/* =================================================================
+   1. PENGATURAN DASAR & VARIABEL
+   ================================================================= */
+:root {
+    --primary-color: #007bff;
+    --primary-hover-color: #0056b3;
+    --background-color: #e3f2fd;
+    --card-background: #ffffff;
+    --text-dark: #333;
+    --text-light: #6c757d;
+    --border-color: #ddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* =================================================================
+   2. HEADER
+   ================================================================= */
+.header-section {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.header p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+/* =================================================================
+   3. KARTU APLIKASI UTAMA
+   ================================================================= */
+.weather-app {
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.search-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+#city-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+#search-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#search-button:hover {
+    background-color: var(--primary-hover-color);
+}
+
+/* =================================================================
+   4. TAMPILAN HASIL (CUACA & PRAKIRAAN)
+   ================================================================= */
+.weather-display, .weather-forecast {
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Cuaca Saat Ini */
+.city-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.weather-icon {
+    width: 100px;
+    height: 100px;
+}
+
+.temperature {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.description {
+    font-size: 18px;
+    color: var(--text-light);
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    color: var(--text-light);
+}
+
+/* Prakiraan Cuaca */
+.weather-forecast {
+    width: 100%;
+    max-width: 800px; /* Lebar lebih besar untuk menampung prakiraan */
+    margin-top: 20px;
+    padding: 20px;
+    background-color: var(--card-background);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-day-title {
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--text-dark);
+    font-size: 18px;
+}
+
+.forecast-day-title:first-of-type {
+    margin-top: 0;
+}
+
+.forecast-card {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}
+
+.forecast-time {
+    flex: 1;
+    text-align: left;
+    font-weight: bold;
+}
+
+.forecast-card img {
+    width: 50px;
+    height: 50px;
+}
+
+.forecast-temp {
+    flex: 1;
+    font-weight: bold;
+}
+
+.forecast-desc {
+    flex: 2;
+    text-align: left;
+    color: var(--text-light);
+    text-transform: capitalize;
+}
